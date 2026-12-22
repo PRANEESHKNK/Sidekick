@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-google-genai
+langchain-mcp-adapters
+langgraph
+gradio
+pydantic
+python-dotenv
+requests
+wikipedia
